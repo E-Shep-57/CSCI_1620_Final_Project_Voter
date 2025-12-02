@@ -128,6 +128,8 @@ class Logic(QMainWindow, Ui_MainWindow):
                 self.clear_radio_buttons()
                 self.clear_radio_buttons()
             else:
+                self.message_red()
+                self.ui.MessageLabel.setText('Please select a option ')
                 return
             if self.check_path():
                 with open(self.data_spot,'a', newline='') as csvfile:
